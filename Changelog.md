@@ -39,7 +39,7 @@ Users can disable this setting if they prefer the old behavior where shotguns wi
 - Added Harmony patches for ammo consumption systems
 - Supports all Yayo's Combat ammo types and magazine systems
 
-**Thanks to** pugen for reporting this issue!
+**Thanks to** Pazik for reporting this issue!
 
 ---
 
@@ -90,6 +90,6 @@ None currently! If you find any bugs, please report them on:
 **Continued by:** Jelly  
 **Special Thanks:**
 
-- pugen for bug reports
+- Pazik, Rulet, Cr0ssley for bug reports
 - All the modders whose weapon mods have compatibility patches
 - The RimWorld modding community
