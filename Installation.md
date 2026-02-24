@@ -3,9 +3,11 @@
 ## Requirements
 
 **Required Mods:**
+
 - [Harmony](https://steamcommunity.com/workshop/filedetails/?id=2009463077) - Required for all patches to work
 
 **Supported RimWorld Versions:**
+
 - 1.3
 - 1.4
 - 1.5

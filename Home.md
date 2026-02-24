@@ -13,6 +13,7 @@ A RimWorld mod that makes pump shotguns and chain shotguns fire actual buckshot 
 ## How It Works
 
 When you fire a shotgun with Proper Shotguns:
+
 1. The weapon fires its configured number of pellets (typically 6-8)
 2. Each pellet deals a portion of the weapon's total damage
 3. Pellets spread naturally, creating realistic shotgun spread patterns

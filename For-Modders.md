@@ -5,6 +5,7 @@ This page explains how to make shotguns from your mod (or another mod) compatibl
 ## Overview
 
 To make a weapon work with Proper Shotguns, you need to:
+
 1. Define the pellet count for the projectile
 2. Change the projectile texture to a single pellet
 3. Set the weapon's verb class to `Verb_ShootShotgun`
@@ -117,6 +118,7 @@ The `<pelletCount>` value determines how many pellets the shotgun fires. Common 
 ## Projectile Textures
 
 You can use any small projectile texture. Common choices:
+
 - `Things/Projectile/Bullet_Small` (recommended for most shotguns)
 - `Things/Projectile/Bullet_BasicRound`
 - Your own custom pellet texture
@@ -143,6 +145,7 @@ If a shotgun can fire different projectile types, you'll need to patch each proj
 ## Testing Your Patch
 
 After creating your patch:
+
 1. Load RimWorld with both mods enabled
 2. Check the dev log for any XML errors
 3. Spawn the shotgun in-game (dev mode: `~` key → "Try place thing directly")
@@ -152,6 +155,7 @@ After creating your patch:
 ## Need Help?
 
 If you need assistance making a compatibility patch:
+
 - Check the `Patches` folder in Proper Shotguns for real examples
 - Ask in the Steam Workshop comments
 - Open an issue on [GitHub](https://github.com/Jellypowered/ProperShotguns/issues)

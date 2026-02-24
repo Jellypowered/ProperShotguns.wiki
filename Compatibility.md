@@ -1,5 +1,9 @@
 # Compatibility
 
+## GunControl
+
+Full support. The virtual magazine system properly consumes only 1 ammo per shot instead of 1 per pellet. Works standalone or alongside Yayo's Combat.
+
 ## Yayo's Combat 3
 
 **Status:** ✅ **Fully Compatible** (as of latest update)
@@ -14,6 +18,7 @@
 Proper Shotguns includes compatibility patches for over 40 weapon mods:
 
 ### Popular Mods
+
 - Vanilla Weapons Expanded (all packs)
 - Rimsenal (Core, Enhanced Vanilla, Feral)
 - Combat Extended Compatible ([RH2] Rimmu-Nation²)
@@ -23,7 +28,9 @@ Proper Shotguns includes compatibility patches for over 40 weapon mods:
 - VFE - Weapons
 
 ### Full List
+
 Check the `Patches` folder for all supported mods, including:
+
 - 21st Century Arsenal
 - Combat Enthusiast's Collection
 - FCP Fallout New Vegas Shotguns
@@ -41,13 +48,14 @@ Check the `Patches` folder for all supported mods, including:
 
 ## Known Issues
 
-**None currently!** 
+**None currently!**
 
 If you find any compatibility issues, please report them on the [GitHub Issues page](https://github.com/Jellypowered/ProperShotguns/issues).
 
 ## Mod Conflicts
 
 **Compatible with:**
+
 - ✅ Yayo's Combat 3
 - ✅ Combat Extended (via separate CE patch mods)
 - ✅ Most weapon mods
@@ -55,6 +63,7 @@ If you find any compatibility issues, please report them on the [GitHub Issues p
 - ✅ Gun Play
 
 **Not compatible with:**
+
 - ❌ Other mods that completely overhaul projectile systems (rare)
 
 ## Combat Extended
