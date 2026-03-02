@@ -123,6 +123,55 @@ You can use any small projectile texture. Common choices:
 - `Things/Projectile/Bullet_BasicRound`
 - Your own custom pellet texture
 
+## Turret Shotguns
+
+**Great news!** As of the latest update, turrets work automatically with Proper Shotguns. You only need to add the `ShotgunExtension` to the projectile - no special verb class needed.
+
+### Template: Turret Compatibility
+
+```xml
+<Patch>
+    <Operation Class="PatchOperationFindMod">
+        <mods>
+            <li>[XND] Proper Shotguns</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+            <success>Always</success>
+            <operations>
+                <!-- Add pellet count to turret projectile -->
+                <li Class="PatchOperationAddModExtension">
+                    <xpath>/Defs/ThingDef[defName="YourTurretShotgunProjectile"]</xpath>
+                    <value>
+                        <li Class="ProperShotguns.ShotgunExtension">
+                            <pelletCount>8</pelletCount>
+                        </li>
+                    </value>
+                </li>
+
+                <!-- Change projectile texture to single pellet -->
+                <li Class="PatchOperationReplace">
+                    <xpath>/Defs/ThingDef[defName="YourTurretShotgunProjectile"]/graphicData/texPath</xpath>
+                    <value>
+                        <texPath>Things/Projectile/Bullet_Small</texPath>
+                    </value>
+                </li>
+
+                <!-- That's it! No verb changes needed for turrets -->
+            </operations>
+        </match>
+    </Operation>
+</Patch>
+```
+
+**How it works:**
+
+- Turrets use `Verb_LaunchProjectile` (standard projectile verb)
+- Proper Shotguns automatically detects shotgun projectiles and fires multiple pellets
+- Works with any turret mod, including modded turrets with reload mechanics
+- Compatible with Yayo's Combat and GunControl ammo systems
+
+**Note:** Turrets will fire the correct number of pellets as long as the projectile has `ShotgunExtension`. The turret building itself doesn't need any special patches.
+
 ## Advanced: Multiple Projectiles
 
 If a shotgun can fire different projectile types, you'll need to patch each projectile and its corresponding verb:

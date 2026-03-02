@@ -1,10 +1,14 @@
 # Compatibility
 
-## GunControl
+## Ammo & Reload Mods
+
+### GunControl
+
+**Status:** ✅ **Fully Compatible**
 
 Full support. The virtual magazine system properly consumes only 1 ammo per shot instead of 1 per pellet. Works standalone or alongside Yayo's Combat.
 
-## Yayo's Combat 3
+### Yayo's Combat 3
 
 **Status:** ✅ **Fully Compatible** (as of latest update)
 
@@ -12,6 +16,30 @@ Full support. The virtual magazine system properly consumes only 1 ammo per shot
 - Works with all Yayo's Combat ammo systems
 - No configuration needed - compatibility is automatic
 - Supports both vanilla `CompReloadable` and Yayo's `CompApparelReloadable`
+
+### Yayo's Combat 3 - Addon
+
+**Status:** ✅ **Fully Compatible**
+
+The popular quality-of-life addon by Syrus works perfectly with Proper Shotguns:
+- Reload gizmos function correctly
+- Auto-reload features work as expected
+- Eject ammo functionality supported
+- All addon features compatible with shotgun pellet system
+
+Works with or without the base Yayo's Combat 3 mod active.
+
+## Turret Support
+
+**Status:** ✅ **Fully Supported** (as of latest update)
+
+Turrets now work automatically with Proper Shotguns! As long as the turret's projectile has the `ShotgunExtension`, it will:
+- Fire the correct number of pellets
+- Properly divide damage per pellet
+- Work with ammo systems (Yayo's Combat, GunControl)
+- Support all shotgun settings and features
+
+See the [For Modders](For-Modders#turret-shotguns) page for details on making turrets compatible.
 
 ## Supported Weapon Mods
 

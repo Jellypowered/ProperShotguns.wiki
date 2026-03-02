@@ -2,6 +2,39 @@
 
 ## Recent Updates
 
+### March 2026 - Turret Support & Yayo's Combat Addon Compatibility
+
+**New Feature: Turret Shotguns Now Work!**
+
+Added full support for turret-mounted shotguns:
+
+- **Automatic pellet firing** - Turrets now correctly fire multiple pellets per shot
+- **Proper damage scaling** - Each pellet deals appropriate divided damage
+- **Ammo compatibility** - Works with Yayo's Combat and GunControl reload systems
+- **No special patches needed** - Just add `ShotgunExtension` to the projectile
+
+**Why this matters:**
+
+- Previously, turrets would fire only ONE pellet with divided damage (making them weak)
+- Now turrets fire the full pellet count (e.g., 6 or 8 pellets) at full effectiveness
+- Works with any turret mod automatically
+
+**Fixed:** Yayo's Combat Addon (by Syrus) now fully supported
+
+- Added edge-case compatibility for addon's transpiler patches
+- Reload gizmos, auto-reload, and eject ammo features all work correctly
+- Both standalone and combined with base Yayo's Combat
+
+**Technical Details:**
+
+- Added postfix patch to `Verb_LaunchProjectile.TryCastShot()` for turret support
+- Removed `CompProjectileVerbCache` requirement from damage/armor/extra damage patches
+- Added specific patches for Yayo's Combat Addon methods
+
+**Thanks to** the community for reporting turret issues!
+
+---
+
 ### February 2026 - Secondary Effects & Compatibility Fixes
 
 **New Feature: Divide Secondary Effects by Pellet Count**
