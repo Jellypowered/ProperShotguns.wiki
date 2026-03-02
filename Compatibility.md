@@ -22,6 +22,7 @@ Full support. The virtual magazine system properly consumes only 1 ammo per shot
 **Status:** ✅ **Fully Compatible**
 
 The popular quality-of-life addon by Syrus works perfectly with Proper Shotguns:
+
 - Reload gizmos function correctly
 - Auto-reload features work as expected
 - Eject ammo functionality supported
@@ -34,6 +35,7 @@ Works with or without the base Yayo's Combat 3 mod active.
 **Status:** ✅ **Fully Supported** (as of latest update)
 
 Turrets now work automatically with Proper Shotguns! As long as the turret's projectile has the `ShotgunExtension`, it will:
+
 - Fire the correct number of pellets
 - Properly divide damage per pellet
 - Work with ammo systems (Yayo's Combat, GunControl)
